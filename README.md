@@ -8,14 +8,17 @@ Outside of product engineering, I’ve contributed as a tech speaker and technic
 
 ### A few things I made
 
+- **[Omamo](https://omamo.app/)** · Save tabs, links, and notes into boards. Every new tab opens your desk.
+- **[Tiny Click](https://tinyclick.kothariji.in/)** · Compress your iPhone photos and free up space. The copies keep their date and place.
 - **[SyntaxMeets](https://github.com/kothariji/SyntaxMeets)** · Create a room, call your friends, and write the algorithm together.
 - **[competitive-programming](https://github.com/kothariji/competitive-programming)** · Everything I solved on the way in, kept public since 2020.
 - **[use-media-stream](https://github.com/kothariji/use-media-stream)** · A React hook for getUserMedia that cleans up after itself.
-- **[BhimIntegers](https://github.com/kothariji/BhimIntegers)** · A C++ library for integers that outgrow `long long`.
+- **[BhimIntegers](https://bhimintegers.kothariji.in/)** · Big integers for C++ in one header, for when `long long` runs out. [Source](https://github.com/kothariji/BhimIntegers).
 
 ### Elsewhere
 
 [kothariji.in](https://kothariji.in) ·
+[Builds](https://kothariji.in/builds) ·
 [Writings](https://kothariji.in/writings) ·
 [Talks](https://kothariji.in/talks) ·
 [LinkedIn](https://www.linkedin.com/in/kotharidhruv/) ·
